@@ -1,0 +1,31 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1758236540254' stop='1758236577635'>
+    <name>Realizar Login</name>
+    <title>Realizar Login</title>
+    <test-cases>
+        <test-case start='1758236540254' status='passed' stop='1758236559302'>
+            <name>Realizar login com sucesso</name>
+            <title>Realizar login com sucesso</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1758236559336' status='passed' stop='1758236565855'>
+            <name>Realizar login com falha de e-mail inválido</name>
+            <title>Realizar login com falha de e-mail inválido</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1758236565911' status='passed' stop='1758236577635'>
+            <name>Realizar login com falha de senha inválida</name>
+            <title>Realizar login com falha de senha inválida</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

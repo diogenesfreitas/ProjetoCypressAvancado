@@ -1,0 +1,31 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1758236581485' stop='1758236584907'>
+    <name>Validar Execução de APIs</name>
+    <title>Validar Execução de APIs</title>
+    <test-cases>
+        <test-case start='1758236581485' status='passed' stop='1758236583435'>
+            <name>Validar Execução da API Obter Marcas</name>
+            <title>Validar Execução da API Obter Marcas</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1758236583471' status='passed' stop='1758236584532'>
+            <name>Validar Execução da API Obter Produtos</name>
+            <title>Validar Execução da API Obter Produtos</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1758236584551' status='passed' stop='1758236584907'>
+            <name>Validar Execução da API Obter Usuário por E-mail</name>
+            <title>Validar Execução da API Obter Usuário por E-mail</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
